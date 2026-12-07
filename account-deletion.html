@@ -177,7 +177,9 @@
       </ul>
       <p>
         익명 사용 통계(세션 ID·화면 조회 등)는 개인을 식별할 수 없도록 처리되어
-        90일 후 자동 삭제됩니다.
+        90일 후 자동 삭제됩니다. 광고 ID는 계정과 연결되지 않으며, 계정 삭제 후에도
+        광고 게재를 위해 남을 수 있습니다. 원하지 않으시면 기기 설정에서 광고 ID를
+        재설정하거나 삭제할 수 있습니다(설정 → Google → 모든 서비스 → 광고).
       </p>
     </section>
 
@@ -246,7 +248,10 @@
       </ul>
       <p>
         Anonymous usage analytics (session IDs, screen views, etc.) are
-        de-identified and automatically deleted after 90 days.
+        de-identified and automatically deleted after 90 days. Advertising ID is not
+        linked to your account and may persist for ad serving after account deletion;
+        you can reset or delete it anytime in your device settings
+        (Settings → Google → All services → Ads).
       </p>
     </section>
 
@@ -262,7 +267,7 @@
     </section>
   </div>
 
-  <footer>&copy; 2025 MagicJohn. All rights reserved.</footer>
+  <footer>&copy; 2026 MagicJohn. All rights reserved.</footer>
 </div>
 
 <script>
@@ -278,7 +283,7 @@ async function submitForm(ev, lang) {
   // network fetch and open the user's mail composer directly so the
   // submission flow is 100% reliable regardless of any infra status.
   // The receiving address (mjyh2000@gmail.com) is monitored by the
-  // developer and deletion requests are processed within 30 days as
+  // developer and deletion requests are processed within 7 days as
   // disclosed in the policy text above.
   const subject = lang === 'ko'
     ? '[octowave: Sleep & Focus] 계정 삭제 요청'

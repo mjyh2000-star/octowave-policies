@@ -1,8 +1,8 @@
 # octowave Legal Documents
 
 This repository hosts the static legal/policy pages for the Android app
-**octowave: Sleep & Focus** (`com.eightsoundhealing.app`), published on
-Google Play by **MagicJohn**.
+**octowave** (`com.eightsoundhealing.app`; Play listing title
+*octowave: Sleep, Focus & Bible*), published on Google Play by **MagicJohn**.
 
 ## Pages
 
@@ -17,15 +17,18 @@ Google Play by **MagicJohn**.
 
 These pages must remain accessible to Google Play's automated and manual
 policy review at all times. Hosting them as static files on GitHub Pages
-gives us a 99.9% SLA at zero cost, decoupled from the app's backend infra.
+gives us high availability at zero cost, decoupled from the app's backend infra.
 
-## URLs (after GitHub Pages activation)
+## URLs (live)
+
+GitHub Pages is active for this repository (`main` branch, repository root)
+and republishes automatically on every push.
 
 ```
-https://[YOUR-GITHUB-USERNAME].github.io/octowave-policies/                       (menu)
-https://[YOUR-GITHUB-USERNAME].github.io/octowave-policies/privacy.html
-https://[YOUR-GITHUB-USERNAME].github.io/octowave-policies/terms.html
-https://[YOUR-GITHUB-USERNAME].github.io/octowave-policies/account-deletion.html
+https://mjyh2000-star.github.io/octowave-policies/                       (menu)
+https://mjyh2000-star.github.io/octowave-policies/privacy.html
+https://mjyh2000-star.github.io/octowave-policies/terms.html
+https://mjyh2000-star.github.io/octowave-policies/account-deletion.html
 ```
 
 Use the last two URLs in Play Console:
@@ -35,9 +38,12 @@ Use the last two URLs in Play Console:
 ## How to update
 
 1. Edit the HTML file directly on GitHub, or push a commit from a local clone.
-2. GitHub Pages auto-rebuilds within ~1 minute.
-3. If the change is material (e.g. new data type collected), re-submit to
-   Google Play via *Policy → Privacy policy → Save* to trigger re-review.
+2. GitHub Pages auto-rebuilds within about a minute; check the commit's
+   `pages build and deployment` run, then open the URL.
+3. Update the `Last Updated` date in `privacy.html` whenever the policy text changes.
+4. If the change is material (e.g. a new data type collected, or a new ad SDK),
+   re-submit to Google Play via *Policy → Privacy policy → Save* to trigger
+   re-review, and update the Data safety form to match.
 
 ## Contact
 

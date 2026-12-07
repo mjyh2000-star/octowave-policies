@@ -82,8 +82,9 @@
   <div class="meta">
     <strong>App:</strong> octowave: Sleep &amp; Focus<br/>
     <strong>Developer / Publisher:</strong> MagicJohn<br/>
-    <strong>Google Play Listing:</strong> com.eightsoundhealing.app<br/>
-    시행일 / Effective: 2025-06-01 &middot; 최종 갱신 / Last Updated: 2026-05-09
+    <strong>Google Play Listing:</strong> com.eightsoundhealing.app
+    (<em>octowave: Sleep, Focus &amp; Bible</em>)<br/>
+    시행일 / Effective: 2025-06-01 &middot; 최종 갱신 / Last Updated: 2026-12-07
   </div>
   <div class="lang-toggle">
     <a href="#ko" class="active">🇰🇷 한국어</a>
@@ -133,17 +134,41 @@
       <h3>다. 익명 사용 통계 (분석)</h3>
       <ul>
         <li>익명 세션 ID, 화면 조회 이벤트, 프리셋 선택 이벤트, 자연 소리/명상 음악 토글 이벤트, 재생 시작/종료, 재생 시간 설정</li>
-        <li>앱 언어 설정, 앱 버전, 디바이스 OS 정보(상세 식별자는 수집하지 않음)</li>
-        <li>수집 방법: 앱 사용 시 자동 기록 (광고 배치 및 서비스 개선 목적)</li>
+        <li>앱 언어 설정, 앱 버전, 디바이스 OS 정보(광고 식별자·기기 지문은 이 분석 이벤트에 포함되지 않습니다. 광고 관련 처리는 아래 라항을 참조하십시오.)</li>
+        <li>수집 방법: 앱 사용 시 자동 기록 (서비스 개선 목적)</li>
       </ul>
 
-      <h3>라. 디바이스 내부 캐시</h3>
+      <h3>라. 광고 및 광고 식별자 (Google AdMob)</h3>
+      <ul>
+        <li>본 앱은 화면에 광고를 표시하며, 이를 위해 <strong>Google LLC의 Google Mobile Ads
+            SDK(AdMob)</strong>를 사용합니다.</li>
+        <li><strong>광고 SDK가 처리할 수 있는 정보</strong>: 광고 ID(Android 광고 ID, AAID),
+            IP 주소(대략적인 지역 추정에 사용), 기기 정보(기기 모델, OS 버전, 언어, 화면 크기),
+            앱 정보(패키지명, 앱 버전), 광고 노출·클릭 등 광고 상호작용 기록</li>
+        <li><strong>수집·처리 주체</strong>: 위 정보는 개발자가 아니라 <strong>제3자 광고
+            SDK(Google)</strong>가 광고 게재, 빈도 제한, 광고 성과 측정, 부정 클릭 방지 목적으로
+            직접 수집·처리합니다. 개발자는 광고 ID를 별도로 저장하거나 다른 목적으로 이용하지
+            않습니다.</li>
+        <li><strong>맞춤형·비맞춤형 광고</strong>: 이용자의 동의·설정과 지역 법규에 따라 맞춤형
+            또는 비맞춤형 광고가 제공됩니다. 비맞춤형 광고의 경우에도 광고 게재와 성과 측정을
+            위해 광고 ID가 사용될 수 있습니다.</li>
+        <li><strong>이용자의 선택</strong>: 기기 설정에서 언제든지 광고 ID를 재설정하거나
+            삭제하고, 맞춤형 광고를 해제할 수 있습니다.<br/>
+            Android: <em>설정 → Google → 모든 서비스 → 광고 → "광고 ID 삭제" /
+            "맞춤형 광고 선택 해제"</em></li>
+        <li><strong>보유 기간</strong>: 광고 관련 정보의 보유·이용 기간은 Google의 정책을
+            따릅니다. 자세한 내용은
+            <a href="https://policies.google.com/technologies/ads">Google 광고 정책</a>을
+            참조하십시오.</li>
+      </ul>
+
+      <h3>마. 디바이스 내부 캐시</h3>
       <ul>
         <li>음원 파일 캐시(이용자 디바이스에만 저장, 서버로 전송되지 않음)</li>
         <li>로그인 토큰 및 언어 설정(AsyncStorage / 디바이스에만 저장)</li>
       </ul>
 
-      <h3>마. 수면 추적 데이터 (선택, 사용자가 명시적으로 활성화 시에만)</h3>
+      <h3>바. 수면 추적 데이터 (선택, 사용자가 명시적으로 활성화 시에만)</h3>
       <ul>
         <li><strong>마이크 데이터(원본 음성)</strong>: 코골이 및 환경 소음 분석 목적으로
             기기 내에서만 처리되며, <strong>서버로 전송되거나 저장되지 않습니다</strong>.
@@ -157,7 +182,7 @@
             기기 설정에서 회수할 수 있습니다.</li>
       </ul>
 
-      <h3>바. 코골이 클립 녹음 (선택, 기본값 비활성화)</h3>
+      <h3>사. 코골이 클립 녹음 (선택, 기본값 비활성화)</h3>
       <ul>
         <li><strong>저장 위치</strong>: 사용자가 설정 화면에서 "코골이 클립 녹음"을
             명시적으로 활성화한 경우에만 작동합니다. 감지된 코골이 및 잠꼬대
@@ -186,17 +211,27 @@
       <ul>
         <li>회원 식별, 로그인 유지, 본인 확인</li>
         <li>이용자의 팔체질에 맞는 사운드/프리셋 추천</li>
-        <li>서비스 사용 패턴 분석을 통한 기능 개선 및 광고 배치 결정</li>
+        <li>서비스 사용 패턴 분석을 통한 기능 개선</li>
+        <li>광고 게재, 광고 빈도 제한 및 광고 성과 측정(제3자 광고 SDK를 통해 처리, 제2조 라항)</li>
         <li>이용약관 및 본 방침 위반 행위 방지, 분쟁 조정</li>
       </ul>
     </section>
 
     <section>
       <h2>4. 개인정보의 제3자 제공</h2>
-      <p>
-        개발자는 이용자의 개인정보를 제3자에게 판매하지 않으며, 다음의 경우를 제외하고는
-        외부에 제공하지 않습니다.
-      </p>
+      <p>개발자는 이용자의 개인정보를 판매하지 않습니다. 다만 앱 내 광고 게재를 위해 아래와
+        같이 제3자에게 정보가 제공(공유)됩니다.</p>
+      <ul>
+        <li><strong>제공받는 자</strong>: Google LLC (Google AdMob / Google Mobile Ads SDK)</li>
+        <li><strong>제공 항목</strong>: 광고 ID(AAID), IP 주소, 기기 정보(모델·OS·언어·화면
+            크기), 앱 정보(패키지명·버전), 광고 노출·클릭 기록</li>
+        <li><strong>제공 목적</strong>: 광고 게재, 빈도 제한, 광고 성과 측정, 부정 클릭·사기 방지</li>
+        <li><strong>보유·이용 기간</strong>: Google의 개인정보처리방침 및 광고 정책에 따름</li>
+        <li><strong>거부 방법</strong>: 기기 설정에서 광고 ID를 재설정·삭제하고 맞춤형 광고를
+            해제할 수 있습니다(제2조 라항). 거부하더라도 비맞춤형 광고는 표시될 수 있습니다.</li>
+      </ul>
+      <p>그 밖에 개발자는 다음의 경우를 제외하고는 이용자의 개인정보를 외부에 제공하지
+        않습니다.</p>
       <ul>
         <li>이용자가 사전에 동의한 경우</li>
         <li>법령에 따라 적법한 절차에 의해 요구되는 경우</li>
@@ -211,6 +246,10 @@
         <li><strong>Google LLC</strong> — Google 계정 로그인 제공</li>
         <li><strong>MongoDB Atlas (또는 자체 호스팅 MongoDB)</strong> — 사용자 정보 및 콘텐츠 저장</li>
       </ul>
+      <p>
+        광고 게재는 Google LLC의 Google Mobile Ads SDK를 통해 이루어지며, 이때 처리되는
+        정보와 목적은 위탁이 아닌 <strong>제3자 제공</strong>으로 제4조에 기재한 바와 같습니다.
+      </p>
     </section>
 
     <section>
@@ -218,6 +257,8 @@
       <ul>
         <li>회원 정보: 회원 탈퇴 시 즉시 파기</li>
         <li>익명 분석 이벤트: 수집일로부터 <strong>90일</strong> 후 자동 삭제(MongoDB TTL 인덱스)</li>
+        <li>광고 식별자 등 광고 관련 정보: 개발자 서버에 저장하지 않으며, 제3자 광고
+            SDK(Google)가 Google의 정책에 따라 처리합니다</li>
         <li>로그인 세션: 발급일로부터 <strong>7일</strong> 후 만료</li>
         <li>관련 법령에 따라 보존이 필요한 경우 해당 법령에서 정한 기간 동안 보관</li>
       </ul>
@@ -308,17 +349,42 @@
       <h3>c. Anonymous Usage Analytics</h3>
       <ul>
         <li>Anonymous session ID, screen views, preset selections, nature/meditation toggles, play start/end events, duration settings</li>
-        <li>App language, app version, OS type (no advertising IDs or device fingerprints)</li>
-        <li>Collected automatically to improve the service and inform ad placement decisions.</li>
+        <li>App language, app version, OS type (no advertising ID or device fingerprint is included in these analytics events — see section 2.d for advertising)</li>
+        <li>Collected automatically to improve the service.</li>
       </ul>
 
-      <h3>d. On-Device Cache</h3>
+      <h3>d. Advertising and Advertising ID (Google AdMob)</h3>
+      <ul>
+        <li>The App displays ads, and uses <strong>Google LLC's Google Mobile Ads SDK
+            (AdMob)</strong> to serve them.</li>
+        <li><strong>Information the advertising SDK may process</strong>: advertising ID
+            (Android Advertising ID, AAID), IP address (used for coarse location), device
+            information (model, OS version, language, screen size), app information
+            (package name, version), and ad interaction data such as impressions and clicks.</li>
+        <li><strong>Who processes it</strong>: this information is collected and processed
+            directly by the <strong>third-party advertising SDK (Google)</strong> for ad
+            delivery, frequency capping, measurement, and invalid-traffic prevention. We do
+            not store the advertising ID ourselves or use it for any other purpose.</li>
+        <li><strong>Personalized and non-personalized ads</strong>: depending on your consent,
+            settings, and local law, ads may be personalized or non-personalized. The
+            advertising ID may still be used to serve and measure non-personalized ads.</li>
+        <li><strong>Your choice</strong>: you can reset or delete your advertising ID and opt
+            out of personalized ads at any time in your device settings.<br/>
+            Android: <em>Settings → Google → All services → Ads → "Delete advertising ID" /
+            "Opt out of Ads Personalization"</em></li>
+        <li><strong>Retention</strong>: retention of advertising information follows Google's
+            policies. See
+            <a href="https://policies.google.com/technologies/ads">Google's Advertising
+            policies</a> for details.</li>
+      </ul>
+
+      <h3>e. On-Device Cache</h3>
       <ul>
         <li>Audio file cache (stored locally on your device only, never sent to our servers)</li>
         <li>Login token and language preference (AsyncStorage on device)</li>
       </ul>
 
-      <h3>e. Sleep Tracking Data (optional, only when explicitly enabled)</h3>
+      <h3>f. Sleep Tracking Data (optional, only when explicitly enabled)</h3>
       <ul>
         <li><strong>Microphone audio (raw)</strong>: Used <strong>only on your device</strong>
             for snore and ambient noise analysis. Raw audio is <strong>never transmitted
@@ -335,7 +401,7 @@
             permission from your device settings.</li>
       </ul>
 
-      <h3>f. Snore Clip Recording (optional, disabled by default)</h3>
+      <h3>g. Snore Clip Recording (optional, disabled by default)</h3>
       <ul>
         <li><strong>Local storage only</strong>: Only when you explicitly enable
             "Snore Clip Recording" in the Settings screen, short audio clips of
@@ -365,7 +431,8 @@
       <ul>
         <li>To identify you, maintain your session, and authenticate requests</li>
         <li>To recommend sounds and presets matching your Eight Constitution</li>
-        <li>To analyze usage patterns and improve features and ad placement</li>
+        <li>To analyze usage patterns and improve features</li>
+        <li>To serve ads, cap ad frequency, and measure ad performance (processed through the third-party advertising SDK — section 2.d)</li>
         <li>To prevent abuse and resolve disputes</li>
       </ul>
     </section>
@@ -373,9 +440,23 @@
     <section>
       <h2>4. Sharing With Third Parties</h2>
       <p>
-        We do <strong>not</strong> sell your personal data. We do not share your
-        information with third parties except in the following cases:
+        We do <strong>not</strong> sell your personal data. However, to serve ads in the App,
+        information is shared with the third party below.
       </p>
+      <ul>
+        <li><strong>Recipient</strong>: Google LLC (Google AdMob / Google Mobile Ads SDK)</li>
+        <li><strong>Data shared</strong>: advertising ID (AAID), IP address, device information
+            (model, OS, language, screen size), app information (package name, version), ad
+            impression and click records</li>
+        <li><strong>Purpose</strong>: ad delivery, frequency capping, ad measurement, invalid
+            traffic and fraud prevention</li>
+        <li><strong>Retention</strong>: per Google's Privacy Policy and advertising policies</li>
+        <li><strong>How to opt out</strong>: reset or delete your advertising ID and turn off
+            personalized ads in your device settings (section 2.d). Non-personalized ads may
+            still be shown.</li>
+      </ul>
+      <p>Otherwise, we do not share your information with third parties except in the following
+        cases:</p>
       <ul>
         <li>With your prior consent</li>
         <li>When required by law or valid legal process</li>
@@ -390,6 +471,11 @@
         <li><strong>Google LLC</strong> — Sign-in with Google</li>
         <li><strong>MongoDB Atlas / self-hosted MongoDB</strong> — User and content storage</li>
       </ul>
+      <p>
+        Ads are served through Google LLC's Google Mobile Ads SDK. The information processed
+        there, and the purpose, are described in section 4 as a <strong>third-party
+        disclosure</strong>, not as a sub-processing arrangement.
+      </p>
     </section>
 
     <section>
@@ -397,6 +483,7 @@
       <ul>
         <li>Account data: deleted upon account termination</li>
         <li>Anonymous analytics events: automatically deleted <strong>90 days</strong> after collection (MongoDB TTL index)</li>
+        <li>Advertising ID and other advertising data: not stored on our servers; processed by the third-party advertising SDK (Google) under Google's policies</li>
         <li>Login sessions: expire <strong>7 days</strong> after issuance</li>
         <li>Information may be retained longer where required by applicable law</li>
       </ul>
@@ -454,7 +541,7 @@
   </div>
 
   <footer>
-    &copy; 2025 MagicJohn. All rights reserved.
+    &copy; 2026 MagicJohn. All rights reserved.
   </footer>
 </div>
 </body>
